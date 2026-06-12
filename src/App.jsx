@@ -11,6 +11,7 @@ import Hadith from './pages/Hadith'
 import Prayers from './pages/Prayers'
 import IslamicLectures from './pages/IslamicLectures'
 import Jikir from './pages/Jikir'
+import QuranTalks from './pages/QuranTalks'
 
 function App() {
 
@@ -29,6 +30,7 @@ function App() {
       <Route path='/prayers' element={<Prayers></Prayers>}> </Route>
       <Route path='/lectures' element={<IslamicLectures></IslamicLectures>}> </Route>
       <Route path='/jikir' element={<Jikir></Jikir>}> </Route>
+      <Route path='/quran-talks' element={<QuranTalks></QuranTalks>}> </Route>
   </Routes>
 
      <Footer></Footer>

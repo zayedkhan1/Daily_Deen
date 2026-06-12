@@ -16,6 +16,7 @@ const Navbar = () => {
     { name: "হাদিস", href: "/hadith" },
     { name: "জিকির", href: "/jikir" },
     { name: "দুআ", href: "/duas" },
+    { name: " কুরআনের বার্তা ", href: "/quran-talks" },
     { name: " ইসলামিক লেকচার ", href: "/lectures" },
    
   ];
