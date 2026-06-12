@@ -12,6 +12,7 @@ import {
   FaBell,
   FaClock,
 } from "react-icons/fa";
+import CorrectSalah from "../components/CorrectSalah";
 
 const Prayers = () => {
   const [prayerTimes, setPrayerTimes] = useState(null);
@@ -351,6 +352,10 @@ const Prayers = () => {
           </AnimatePresence>
         )}
       </div>
+
+
+         <CorrectSalah></CorrectSalah>
+
     </section>
   );
 };

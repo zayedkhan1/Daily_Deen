@@ -14,8 +14,10 @@ const Navbar = () => {
     { name: " নামাজ ", href: "/prayers" },
     { name: " কুরআন ", href: "/quran" },
     { name: "হাদিস", href: "/hadith" },
+    { name: "জিকির", href: "/jikir" },
     { name: "দুআ", href: "/duas" },
     { name: " ইসলামিক লেকচার ", href: "/lectures" },
+   
   ];
  
   // Animation variants
@@ -54,6 +56,7 @@ const Navbar = () => {
                 Daily Deen
               </motion.span>
             </a>
+            
           </div>
 
           {/* Desktop Navigation Links */}
