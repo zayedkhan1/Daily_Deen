@@ -15,6 +15,7 @@ const Navbar = () => {
     { name: " কুরআন ", href: "/quran" },
     { name: "হাদিস", href: "/hadith" },
     { name: "দুআ", href: "/duas" },
+    { name: " ইসলামিক লেকচার ", href: "/lectures" },
   ];
  
   // Animation variants
