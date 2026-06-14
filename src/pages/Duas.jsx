@@ -13,127 +13,123 @@ const Duas = () => {
   // Comprehensive dua collection
   const duasData = [
     // Morning & Evening
-    {
-      id: 1,
-      category: "Morning & Evening",
-      title: "Dua for Morning & Evening Protection",
-      arabic:
-        "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
-      translation:
-        "O Allah, I have entered a new morning and I call upon You and the bearers of Your Throne, Your angels, and all Your creation to bear witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad is Your slave and Messenger.",
-      source: "Abu Dawud, 4/322",
-      reference: "Daily Protection",
-    },
-    {
-      id: 2,
-      category: "Morning & Evening",
-      title: "Dua for Forgiveness",
-      arabic: "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
-      translation: "I seek forgiveness from Allah and repent to Him.",
-      source: "Bukhari, 7/168",
-      reference: "Remembrance",
-    },
-    // Entering/Leaving Home
-    {
-      id: 3,
-      category: "Entering & Leaving Home",
-      title: "Dua for Leaving Home",
-      arabic:
-        "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      translation:
-        "In the name of Allah, I put my trust in Allah. There is no might nor power except with Allah.",
-      source: "Abu Dawud, 5095",
-      reference: "Protection",
-    },
-    {
-      id: 4,
-      category: "Entering & Leaving Home",
-      title: "Dua for Entering Home",
-      arabic:
-        "بِسْمِ اللَّهِ وَلَجْنَا وَبِسْمِ اللَّهِ خَرَجْنَا وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا",
-      translation:
-        "In the name of Allah we enter and in the name of Allah we leave, and upon our Lord we rely.",
-      source: "Abu Dawud",
-      reference: "Blessings",
-    },
-    // Before/After Eating
-    {
-      id: 5,
-      category: "Eating & Drinking",
-      title: "Dua Before Eating",
-      arabic: "بِسْمِ اللَّهِ",
-      translation: "In the name of Allah.",
-      source: "Bukhari, 7/88",
-      reference: "Blessing",
-    },
-    {
-      id: 6,
-      category: "Eating & Drinking",
-      title: "Dua After Eating",
-      arabic:
-        "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
-      translation:
-        "All praise is due to Allah who fed me this and provided it for me without any might or power on my part.",
-      source: "Tirmidhi, 3458",
-      reference: "Gratitude",
-    },
-    // Travel
-    {
-      id: 7,
-      category: "Travel",
-      title: "Dua for Travel",
-      arabic:
-        "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى",
-      translation:
-        "O Allah, we ask You for righteousness, piety, and deeds that please You during this journey of ours.",
-      source: "Muslim, 1342",
-      reference: "Safety",
-    },
-    // General Duas
-    {
-      id: 8,
-      category: "Forgiveness & Repentance",
-      title: "Sayyidul Istighfar (Best Dua for Forgiveness)",
-      arabic:
-        "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
-      translation:
-        "O Allah, You are my Lord, none has the right to be worshipped but You. You created me and I am Your servant. I abide by Your covenant and promise as best I can. I seek refuge in You from the evil I have done. I acknowledge Your favors upon me and I confess my sins. So forgive me, for none forgives sins but You.",
-      source: "Bukhari, 8/168",
-      reference: "Major Forgiveness",
-    },
-    {
-      id: 9,
-      category: "Health & Well-being",
-      title: "Dua for Healing (Sickness)",
-      arabic:
-        "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
-      translation:
-        "I ask Allah, the Mighty, the Lord of the Mighty Throne, to cure you.",
-      source: "Tirmidhi, 2083",
-      reference: "For sick person",
-    },
-    {
-      id: 10,
-      category: "Parents & Family",
-      title: "Dua for Parents",
-      arabic:
-        "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
-      translation:
-        "My Lord, have mercy on them as they raised me when I was small.",
-      source: "Quran 17:24",
-      reference: "Mercy",
-    },
-    {
-      id: 11,
-      category: "Anxiety & Distress",
-      title: "Dua for Anxiety and Sorrow",
-      arabic:
-        "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ سَمَّيْتَ بِهِ نَفْسَكَ أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي وَنُورَ صَدْرِي وَجَلَاءَ حُزْنِي وَذَهَابَ هَمِّي",
-      translation:
-        "O Allah, I am Your servant, son of Your servant, son of Your maidservant. My forelock is in Your hand. Your command over me is ever executed and Your decree over me is just. I ask You by every name belonging to You which You have named Yourself with, or revealed in Your Book, or taught to any of Your creation, or which You have kept in the knowledge of the unseen with You – that You make the Quran the spring of my heart, the light of my chest, the banisher of my grief and the remover of my anxiety.",
-      source: "Ahmad 1/391",
-      reference: "Peace",
-    },
+{
+  id: 1,
+  category: "সকাল ও সন্ধ্যা",
+  title: "সকাল ও সন্ধ্যার সুরক্ষার দোয়া",
+  arabic:
+    "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+  translation:
+    "হে আল্লাহ! আমি এই সকালে আপনাকে, আপনার আরশ বহনকারী ফেরেশতাগণকে, আপনার সকল ফেরেশতাকে এবং আপনার সমস্ত সৃষ্টিকে সাক্ষী রাখছি যে, আপনি একমাত্র আল্লাহ, আপনি ছাড়া কোনো উপাস্য নেই, আপনার কোনো শরিক নেই এবং মুহাম্মদ (ﷺ) আপনার বান্দা ও রাসূল।",
+  source: "আবু দাউদ, ৪/৩২২",
+  reference: "দৈনিক সুরক্ষা",
+},
+{
+  id: 2,
+  category: "সকাল ও সন্ধ্যা",
+  title: "ক্ষমা প্রার্থনার দোয়া",
+  arabic:  " ( আস্তাগফিরুল্লাহ ওয়া আতুবু ইলাইহি ) أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ   "  ,
+  translation: "আমি আল্লাহর কাছে ক্ষমা চাই এবং তাঁর নিকট তাওবা করি।",
+  source: "বুখারি, ৭/১৬৮",
+  reference: "যিকির",
+},
+{
+  id: 3,
+  category: "ঘরে প্রবেশ ও বের হওয়া",
+  title: "বাড়ি থেকে বের হওয়ার দোয়া",
+  arabic:
+    "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  translation:
+    "আল্লাহর নামে (বের হচ্ছি), আল্লাহর উপর ভরসা করলাম। আল্লাহর সাহায্য ছাড়া কোনো শক্তি ও সামর্থ্য নেই।",
+  source: "আবু দাউদ, ৫০৯৫",
+  reference: "সুরক্ষা",
+},
+{
+  id: 4,
+  category: "ঘরে প্রবেশ ও বের হওয়া",
+  title: "বাড়িতে প্রবেশের দোয়া",
+  arabic:
+    "بِسْمِ اللَّهِ وَلَجْنَا وَبِسْمِ اللَّهِ خَرَجْنَا وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا",
+  translation:
+    "আল্লাহর নামে আমরা প্রবেশ করি, আল্লাহর নামে আমরা বের হই এবং আমাদের প্রতিপালক আল্লাহর উপরই আমরা ভরসা করি।",
+  source: "আবু দাউদ",
+  reference: "বরকত",
+},
+{
+  id: 5,
+  category: "খাওয়া ও পান করা",
+  title: "খাওয়ার পূর্বের দোয়া",
+  arabic: "بِسْمِ اللَّهِ",
+  translation: "আল্লাহর নামে।",
+  source: "বুখারি, ৭/৮৮",
+  reference: "বরকত",
+},
+{
+  id: 6,
+  category: "খাওয়া ও পান করা",
+  title: "খাওয়ার পরের দোয়া",
+  arabic:
+    "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+  translation:
+    "সমস্ত প্রশংসা আল্লাহর, যিনি আমাকে এই খাদ্য খাওয়ালেন এবং আমার কোনো শক্তি বা সামর্থ্য ছাড়াই তা আমাকে দান করলেন।",
+  source: "তিরমিযি, ৩৪৫৮",
+  reference: "কৃতজ্ঞতা",
+},
+{
+  id: 7,
+  category: "সফর",
+  title: "সফরের দোয়া",
+  arabic:
+    "اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى",
+  translation:
+    "হে আল্লাহ! আমরা এই সফরে আপনার কাছে নেকি, তাকওয়া এবং এমন আমল প্রার্থনা করি যা আপনাকে সন্তুষ্ট করে।",
+  source: "মুসলিম, ১৩৪২",
+  reference: "নিরাপত্তা",
+},
+{
+  id: 8,
+  category: "ক্ষমা ও তাওবা",
+  title: "সাইয়্যিদুল ইস্তিগফার (সর্বোত্তম ক্ষমা প্রার্থনার দোয়া)",
+  arabic:
+    "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+  translation:
+    "হে আল্লাহ! আপনি আমার প্রতিপালক, আপনি ছাড়া কোনো উপাস্য নেই। আপনি আমাকে সৃষ্টি করেছেন এবং আমি আপনার বান্দা। আমি আমার সাধ্য অনুযায়ী আপনার অঙ্গীকার ও প্রতিশ্রুতির উপর অটল আছি। আমি আমার কৃতকর্মের অনিষ্ট থেকে আপনার আশ্রয় চাই। আপনার দেওয়া নিয়ামতের স্বীকৃতি দিচ্ছি এবং আমার গুনাহ স্বীকার করছি। অতএব আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া গুনাহ ক্ষমাকারী আর কেউ নেই।",
+  source: "বুখারি, ৮/১৬৮",
+  reference: "মহান ক্ষমা",
+},
+{
+  id: 9,
+  category: "স্বাস্থ্য ও সুস্থতা",
+  title: "রোগমুক্তির দোয়া",
+  arabic:
+    "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+  translation:
+    "আমি মহান আল্লাহর কাছে প্রার্থনা করি, যিনি মহান আরশের রব, তিনি যেন আপনাকে সুস্থতা দান করেন।",
+  source: "তিরমিযি, ২০৮৩",
+  reference: "রোগীর জন্য",
+},
+{
+  id: 10,
+  category: "পিতা-মাতা ও পরিবার",
+  title: "পিতা-মাতার জন্য দোয়া",
+  arabic:
+    "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+  translation:
+    "হে আমার রব! তাদের প্রতি দয়া করুন, যেমন তারা শৈশবে আমাকে লালন-পালন করেছেন।",
+  source: "আল-কুরআন ১৭:২৪",
+  reference: "রহমত",
+},
+{
+  id: 11,
+  category: "দুশ্চিন্তা ও কষ্ট",
+  title: "দুশ্চিন্তা ও দুঃখ দূর করার দোয়া",
+  arabic:
+    "اللَّهُمَّ إِنِّي عَبْدُكَ، ابْنُ عَبْدِكَ، ابْنُ أَمَتِكَ، نَاصِيَتِي بِيَدِكَ، مَاضٍ فِيَّ حُكْمُكَ، عَدْلٌ فِيَّ قَضَاؤُكَ، أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ سَمَّيْتَ بِهِ نَفْسَكَ أَوْ أَنْزَلْتَهُ فِي كِتَابِكَ أَوْ عَلَّمْتَهُ أَحَدًا مِنْ خَلْقِكَ أَوِ اسْتَأْثَرْتَ بِهِ فِي عِلْمِ الْغَيْبِ عِنْدَكَ أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي وَنُورَ صَدْرِي وَجَلَاءَ حُزْنِي وَذَهَابَ هَمِّي",
+  translation:
+    "হে আল্লাহ! আমি আপনার বান্দা, আপনার বান্দার পুত্র এবং আপনার বান্দীর পুত্র। আমার কপাল আপনার হাতে। আপনার বিধান আমার উপর কার্যকর এবং আপনার ফয়সালা আমার ব্যাপারে ন্যায়সঙ্গত। আমি আপনার সকল নামের উসিলায় আপনার কাছে প্রার্থনা করছি, যেসব নাম দ্বারা আপনি নিজেকে নামকরণ করেছেন, অথবা আপনার কিতাবে নাযিল করেছেন, অথবা আপনার সৃষ্টির কাউকে শিক্ষা দিয়েছেন, অথবা নিজের অদৃশ্য জ্ঞানে সংরক্ষণ করে রেখেছেন—আপনি যেন কুরআনকে আমার হৃদয়ের প্রশান্তি, বক্ষের আলো, দুঃখ দূর করার মাধ্যম এবং দুশ্চিন্তা অপসারণের উপায় বানিয়ে দেন।",
+  source: "মুসনাদ আহমাদ, ১/৩৯১",
+  reference: "প্রশান্তি",
+},
   ];
 
   const categories = [
@@ -203,13 +199,13 @@ const Duas = () => {
             animate={{ opacity: 1, y: 0 }}
             className="text-3xl md:text-4xl font-bold text-gray-800"
           >
-            Daily Duas (Supplications)
+            দৈনন্দিন দোয়াসমূহ
           </motion.h2>
           <div className="w-24 h-1 bg-emerald-500 mx-auto mt-3 rounded-full" />
           <p className="text-gray-600 mt-3 flex items-center justify-center gap-2">
             <FaHandsPraying  className="text-yellow-500" />
     
-            Authentic duas for every aspect of life
+            জীবনের প্রতিটি ক্ষেত্রে কুরআন ও সুন্নাহ থেকে সংকলিত সহীহ দোয়াসমূহ
           </p>
         </div>
 
@@ -223,7 +219,7 @@ const Duas = () => {
             <div className="p-6 text-white">
               <div className="flex items-center gap-2 mb-2">
                 <FaStar className="text-yellow-400" />
-                <span className="text-yellow-300 font-semibold">Dua of the Day</span>
+                <span className="text-yellow-300 font-semibold">আজকের নির্বাচিত দোয়া</span>
               </div>
               <p className="text-right text-2xl font-arabic leading-loose">
                 {duaOfDay.arabic}
@@ -242,7 +238,7 @@ const Duas = () => {
             <FaSearch className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
             <input
               type="text"
-              placeholder="Search duas (Arabic, English, title)..."
+              placeholder="দোয়া অনুসন্ধান করুন (আরবি, ইংরেজি, শিরোনাম)..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500"
@@ -310,7 +306,7 @@ const Duas = () => {
 
         {/* Footer note */}
         <div className="text-center text-xs text-gray-400 mt-10">
-          <p>All duas are authentic from Quran and Hadith (Bukhari, Muslim, etc.)</p>
+          <p>সকল দোয়া কুরআন ও সহীহ হাদিস (বুখারি, মুসলিম ইত্যাদি) থেকে সংকলিত।</p>
         </div>
       </div>
     </section>
